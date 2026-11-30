@@ -1,0 +1,10 @@
+import SMTPTransport from "nodemailer/lib/smtp-transport";
+import envConfig from "./env.config.js";
+const { email } = envConfig;
+export const emailConfig = {
+    service: "gmail",
+    auth: {
+        user: email.user,
+        pass: email.pass,
+    },
+};
